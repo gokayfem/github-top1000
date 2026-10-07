@@ -1,0 +1,3 @@
+@font-face { font-family: 'Display'; src: url(brand/fonts/geist.woff2) format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'UI'; src: url(brand/fonts/JetBrainsMono-400.woff2) format('woff2'); font-weight: 400; }
+:root { --bg: #0B0B0F; --ink: #F4F4F0; --dim: #25252B; --mute: #8C8C96; --accent: #C6F24E; --card: #F4F4F0; }
